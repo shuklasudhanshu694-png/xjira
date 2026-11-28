@@ -1,0 +1,12 @@
+const fs = require('fs');
+const assert = require('assert');
+const html = fs.readFileSync('index.html','utf8');
+const js = fs.readFileSync('src/app.js','utf8');
+const css = fs.readFileSync('src/styles.css','utf8');
+assert(html.includes('src/app.js') && html.includes('src/styles.css'), 'HTML references app assets');
+assert(js.includes('function mdToWiki') && js.includes('function wikiToMd'), 'converter functions exist');
+assert(js.includes('function buildJql') && js.includes('function safePreview'), 'JQL builder and preview exist');
+assert(js.includes('navigator.clipboard') && js.includes('downloadText'), 'copy/download actions exist');
+assert(css.includes('@media(max-width:760px)'), 'mobile layout exists');
+assert(!js.includes('fetch(') && !js.includes('XMLHttpRequest'), 'no app API network calls');
+console.log('IssueCraft static smoke checks passed.');

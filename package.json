@@ -1,0 +1,1 @@
+{"name":"issuecraft-jira-workbench","version":"1.0.0","private":true,"description":"Local-first Jira content preparation tools","scripts":{"check":"node --check src/app.js && node tests/smoke-check.js"},"license":"MIT"}

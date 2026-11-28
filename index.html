@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10151e"><meta name="description" content="Local-first Jira content workbench: format, convert, build JQL, and prepare clear project updates.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="src/favicon.svg" type="image/svg+xml">
+<title>IssueCraft — Jira Delivery Workbench</title><link rel="stylesheet" href="src/styles.css">
+</head><body>
+<div class="shell">
+<aside class="sidebar"><a class="brand" href="#home"><span class="brand-mark">✳</span><span>IssueCraft<small>JIRA DELIVERY WORKBENCH</small></span></a>
+<div class="workspace"><span class="avatar">IC</span><span><b>Personal workspace</b><small>Local session</small></span><span class="dot"></span></div>
+<nav aria-label="Main tools"><p class="nav-label">WORKBENCH</p>
+<button class="nav active" data-tool="convert"><span>⇄</span> Markdown ↔ Jira <kbd>01</kbd></button>
+<button class="nav" data-tool="jql"><span>⌕</span> JQL builder <kbd>02</kbd></button>
+<button class="nav" data-tool="editor"><span>▤</span> Wiki markup editor <kbd>03</kbd></button>
+<button class="nav" data-tool="update"><span>↗</span> Update formatter <kbd>04</kbd></button>
+<button class="nav" data-tool="guide"><span>⌘</span> Jira field guide <kbd>05</kbd></button>
+</nav><div class="side-bottom"><div class="privacy"><span>◉</span><div><b>Local-first by design</b><small>Your text stays in this browser. No Jira connection.</small></div></div><small class="version">ISSUECRAFT · 1.0.0</small></div></aside>
+<main class="main"><header class="topbar"><div class="crumb">Workspace <span>/</span> <b id="crumb">Markdown ↔ Jira</b></div><div class="top-actions"><span class="local-badge"><i></i> Runs locally</span><button class="icon-btn" id="themeBtn" aria-label="Toggle theme" title="Toggle theme">◐</button></div></header>
+<section class="welcome" id="home"><div><div class="eyebrow"><span class="eyebrow-dot"></span> YOUR JIRA DELIVERY DESK</div><h1>Make the ticket ready<br><em>before you move the card.</em></h1><p>Prepare clean Jira content, shape your search, and share progress clearly — without connecting your Jira account.</p></div><div class="hero-art" aria-hidden="true"><div class="art-card card-back"># sprint-review</div><div class="art-card card-front"><div class="art-line short"></div><div class="art-line"></div><div class="art-chip">READY TO PASTE</div><div class="art-line"></div><div class="art-line mid"></div></div><div class="art-orbit">✳</div></div></section>
+<div class="tool-tabs" role="tablist"><button class="tab active" data-tool="convert">01 <span>Convert</span></button><button class="tab" data-tool="jql">02 <span>Build JQL</span></button><button class="tab" data-tool="editor">03 <span>Markup editor</span></button><button class="tab" data-tool="update">04 <span>Share update</span></button><button class="tab" data-tool="guide">05 <span>Field guide</span></button></div>
+<section class="tool-panel" id="toolPanel"></section>
+<footer><span>IssueCraft is an independent utility. Not affiliated with Atlassian.</span><span>Private by default <b>·</b> Built for focused work</span></footer></main></div>
+<script src="src/app.js" defer></script><script>if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});</script>
+</body></html>
